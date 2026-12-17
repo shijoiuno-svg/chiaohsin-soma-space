@@ -76,7 +76,17 @@ const somaDevelopmentAudienceInteractive=`<div class="soma-development-audience 
 somaDevelopmentSections[4]=somaDevelopmentAudienceInteractive;
 const somaDevelopmentAudienceInteractiveRefined=somaDevelopmentAudienceInteractive.replace('<div class="soma-audience-figure" aria-live="polite"><div class="soma-audience-figure-frame"><img src="./assets/soma-development-audience-frame-0.png" alt="自然站立的動作人物" width="300" height="390" /></div><p><span class="soma-audience-sprout" aria-hidden="true"></span>點選上方選項，小人會隨著你的選擇一步步向前。</p></div>','<div class="soma-audience-figure" aria-live="polite"><div class="soma-audience-figure-frame"><img src="./assets/soma-development-audience-frame-0.png" alt="自然站立的動作人物" width="300" height="390" /></div></div>').replaceAll('的人</span></span>','<span class="soma-audience-no-break">的人</span></span></span>').replaceAll('<strong>','<strong><img class="soma-audience-title-sprout" src="./assets/audience-card-sprout.png" alt="" aria-hidden="true" />');
 somaDevelopmentSections[4]=somaDevelopmentAudienceInteractiveRefined;
-const somaDevelopmentCourseList=`<p class="soma-development-course-list-note">這裡將整理肢體開發系列的課程與學習內容。<br>課程系統建置完成後，將依不同主題持續更新。</p>`;
+const somaDevelopmentCourseList=`<div class="somatic-course-library soma-development-course-library" aria-label="肢體開發系列課程">
+  <a class="somatic-course-card somatic-course-card--available" href="/core-magazine/">
+    <div class="somatic-course-card-media">
+      <img src="./assets/core-exploration-course-cover.png" alt="仰躺屈膝，感受呼吸與核心的連動" width="1448" height="1086" loading="lazy" />
+    </div>
+    <div class="somatic-course-card-body">
+      <h3>核心多面向感知探索</h3>
+      <p>從身體的核心出發，探索穩定、連結與自由，感受核心如何參與全身的動作。</p>
+    </div>
+  </a>
+</div>`;
 somaDevelopmentSections[5]=somaDevelopmentCourseList;
 const danceTheatreSections={
 1:`<div class="reading dance-theatre-intro"><p>舞蹈劇場以身體為起點，透過舞蹈、劇場、意象與生命經驗，探索動作、故事與創造的各種可能。</p><p>課程從身心感受出發，在流動與創作中探索情感、意象、節奏與空間，逐漸發現身體表達的多樣性，也遇見不同的自己。</p></div>`,

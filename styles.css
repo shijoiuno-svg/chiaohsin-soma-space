@@ -166,8 +166,6 @@ body.is-desktop-long-read-route.is-site-header-collapsed #dance,body.is-desktop-
 /* Soma Development Section 04 self-recognition experiment only. */
 .soma-development-audience{max-width:72rem}.soma-audience-intro{margin:0;color:#477b99;font-size:clamp(1rem,.95rem + .2vw,1.1rem);font-weight:400;line-height:1.9}.soma-audience-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2.5rem,7vw,7rem);row-gap:1.45rem;margin-top:2.15rem}.soma-audience-item{display:grid;grid-template-columns:1.15rem minmax(0,1fr);gap:.8rem;align-items:start;margin:0;color:var(--ink);font-size:clamp(1rem,.92rem + .35vw,1.18rem);font-weight:400;line-height:1.85}.soma-audience-marker{width:.92rem;height:.92rem;box-sizing:border-box;border:1.5px solid rgba(71,123,153,.72);border-radius:50%;margin-top:.48em}.soma-audience-response{margin:3rem 0 0;color:rgba(71,123,153,.86);font-size:clamp(.98rem,.92rem + .25vw,1.1rem);font-weight:400;line-height:1.9}@media(max-width:760px){.soma-audience-list{grid-template-columns:1fr;row-gap:1.3rem;margin-top:1.8rem}.soma-audience-item{grid-template-columns:1.1rem minmax(0,1fr);gap:.75rem;font-size:1.08rem;line-height:1.95}.soma-audience-marker{width:.88rem;height:.88rem;margin-top:.5em}.soma-audience-response{margin-top:2.55rem;font-size:1.03rem;line-height:1.95}}
 
-/* Soma Development Section 05 temporary course-system status only. */
-.soma-development-course-list-note{width:min(100%,46rem);margin:0;color:var(--muted);font-size:clamp(1rem,.92rem + .35vw,1.18rem);font-weight:400;line-height:2}
 .somatic-awareness-course-list-note{width:min(100%,46rem);margin:0;color:var(--muted);font-size:clamp(1rem,.92rem + .35vw,1.18rem);font-weight:400;line-height:2}
 
 /* Integrated myofascial magazine route. */
@@ -205,6 +203,7 @@ body.is-contact-route .site-footer{margin-top:2rem}
 .somatic-course-card--available{cursor:pointer;transition:border-color .18s ease,background-color .18s ease,transform .18s ease}
 .somatic-course-card--available:hover{border-color:rgba(56,90,67,.62);background:rgba(255,253,248,.96);transform:translateY(-2px)}
 .somatic-course-card--available:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.soma-development-course-library .somatic-course-card:focus-visible{outline-color:#477b99}
 .somatic-course-card--placeholder{border-style:dashed;opacity:.72}
 .somatic-course-card-placeholder-image{display:grid;place-items:center}
 .somatic-course-card-placeholder-image::before{position:absolute;width:38%;aspect-ratio:1;border:1px solid rgba(104,115,68,.2);border-radius:50%;content:""}
