@@ -88,12 +88,11 @@ const somaDevelopmentCourseList=`<div class="somatic-course-library soma-develop
   </a>
   <a class="somatic-course-card somatic-course-card--available" href="/spinal-series-guide/">
     <div class="somatic-course-card-media" style="background: #F6F3ED;">
-      <img src="./spinal-series-guide/media/cover.png" alt="螺旋舞動的封面人物" width="1672" height="941" loading="lazy" onerror="this.hidden = true;" />
+      <img src="./spinal-series-guide/media/cover.png" alt="螺旋舞動的封面人物" width="1672" height="941" loading="lazy" style="object-position: 86% center;" onerror="this.hidden = true;" />
     </div>
     <div class="somatic-course-card-body">
-      <h3>脊椎活化與正位</h3>
-      <p>系列導讀・4 個課程主題</p>
-      <p>從身體的中軸出發，重新尋找流動與均衡。</p>
+      <h3>脊椎活化與正位系列導讀</h3>
+      <p>透過放鬆、覺知動作與舞蹈性舒展，探索脊椎的流動、中軸與均衡。</p>
     </div>
   </a>
 </div>`;

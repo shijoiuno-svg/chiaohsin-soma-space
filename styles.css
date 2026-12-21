@@ -204,6 +204,23 @@ body.is-contact-route .site-footer{margin-top:2rem}
 .somatic-course-card--available:hover{border-color:rgba(56,90,67,.62);background:rgba(255,253,248,.96);transform:translateY(-2px)}
 .somatic-course-card--available:focus-visible{outline:2px solid var(--green);outline-offset:4px}
 .soma-development-course-library .somatic-course-card:focus-visible{outline-color:#477b99}
+/* Keep the 4:3 cover and size the text panel independently of each description. */
+.soma-development-course-library{--soma-card-body-height:11.1rem}
+.soma-development-course-library .somatic-course-card{min-height:0}
+.soma-development-course-library .somatic-course-card-media{flex:none}
+.soma-development-course-library .somatic-course-card-body{
+  display:block;
+  flex:none;
+  block-size:var(--soma-card-body-height);
+  overflow:auto;
+  overflow-wrap:anywhere;
+}
+@media(max-width:600px){
+  .soma-development-course-library{--soma-card-body-height:7.8rem}
+}
+@media(width < 320px){
+  .soma-development-course-library{--soma-card-body-height:9.3rem}
+}
 .somatic-course-card--placeholder{border-style:dashed;opacity:.72}
 .somatic-course-card-placeholder-image{display:grid;place-items:center}
 .somatic-course-card-placeholder-image::before{position:absolute;width:38%;aspect-ratio:1;border:1px solid rgba(104,115,68,.2);border-radius:50%;content:""}
