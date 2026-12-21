@@ -65,7 +65,7 @@ img[hidden] { display: none; }
 .english { font: italic 1.24rem/1.45 Georgia, serif; color: var(--deep); }
 .art-frame { background: var(--paper); }
 .portrait { aspect-ratio: 3/4; }
-.dance-art { aspect-ratio: 4/3; background: var(--blue); }
+.closing .dance-art { width: min(100%, 25rem); aspect-ratio: 3/4; justify-self: center; }
 .art figcaption { margin-top: .75rem; color: var(--muted); text-align: center; font-size: .9rem; }
 .reversed { grid-template-columns: .98fr 1.02fr; }
 .reversed > :first-child { grid-column: 2; }
@@ -180,7 +180,8 @@ img[hidden] { display: none; }
 .confluence { background: var(--deep); color: white; padding: .9rem .6rem; text-align: center; line-height: 1.55; }
 .confluence strong { font-size: 1.16rem; }
 .confluence p { margin-top: .22rem; }
-.bridge { margin-top: 1.5rem; color: var(--muted); }
+.bridge { color: var(--muted); }
+.bridge-break { display: none; }
 
 .course-map { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(.7rem, 4vw, 3rem); max-width: 59rem; margin: 2.15rem auto 0; }
 .course-column { display: grid; gap: .6rem; min-width: 0; }
@@ -222,9 +223,34 @@ img[hidden] { display: none; }
 .course-arrow::after { content: ""; position: absolute; bottom: 0; left: -.3rem; width: .49rem; height: .49rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .optional .course-arrow { border-left-style: dashed; }
 .closing-band { background: #edf1f3; }
-.closing { grid-template-columns: 1.15fr .85fr; }
+.closing { grid-template-columns: minmax(0, 28rem) minmax(0, 31rem); justify-content: center; }
 footer.masthead { padding-block: 1.5rem; }
 
+@media (width > 58rem) {
+  .methods {
+    grid-template-areas: "triangle pathways" "bridge pathways";
+    grid-template-rows: min-content auto;
+    row-gap: .75rem;
+  }
+  .triangle-figure { grid-area: triangle; }
+  .path-figure { grid-area: pathways; display: flex; flex-direction: column; }
+  .path-figure .pathways { margin-top: auto; }
+  .bridge { grid-area: bridge; align-self: end; justify-self: center; text-align: start; }
+  .bridge-break { display: initial; }
+}
+@media (width > 49rem) {
+  .closing {
+    /* Keep the copy near the original horizontal-photo layout's 0.85fr column. */
+    --photo-width: clamp(20.6rem, 23.7rem - 3.5vw, 21.5rem);
+    --copy-width: min(30rem, (100% - clamp(1.8rem, 6vw, 6rem)) * .425);
+    grid-template-columns: minmax(0, var(--photo-width)) minmax(0, var(--copy-width));
+    column-gap: min(7rem, 100% - var(--photo-width) - var(--copy-width));
+  }
+  .closing .dance-art {
+    width: 100%;
+    background: transparent;
+  }
+}
 @media (max-width: 58rem) {
   .methods { grid-template-columns: 1fr; }
   .method-figure { width: min(100%, 42rem); justify-self: center; }
@@ -312,6 +338,7 @@ footer.masthead { padding-block: 1.5rem; }
   .split { grid-template-columns: 1fr; }
   .reversed > :first-child, .reversed > :last-child { grid-column: auto; grid-row: auto; }
   .art { width: min(100%, 31rem); justify-self: center; }
+  .closing .dance-art { width: min(100%, 17.5rem); }
 }
 @media (max-width: 24rem) {
   .cover-copy { padding-inline: 1rem; }
