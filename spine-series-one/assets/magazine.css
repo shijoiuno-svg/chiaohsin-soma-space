@@ -55,7 +55,7 @@ body:has(.magazine[data-course-magazine="spine-series-one"]) {
   letter-spacing: .025em;
   color: #211e1a;
 }
-.series-opening-copy > p { margin: 0 0 .95rem; font-weight: 350; }
+.series-opening-copy > p { margin: 0 0 .95rem; }
 .series-opening-copy > .series-lead { margin-bottom: 1.4rem; color: var(--purple-mid); font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 600; }
 .series-opening-figure {
   width: min(100%, 27rem);
