@@ -104,6 +104,15 @@ const somaDevelopmentCourseList=`<div class="somatic-course-library soma-develop
       <p>透過輕柔的活動與多面向的伸展，釋放全身張力，探索脊椎的活動空間，重新感受身體的連結、流動與均衡。</p>
     </div>
   </a>
+  <a class="somatic-course-card somatic-course-card--available" href="/spine-series-two/">
+    <div class="somatic-course-card-media">
+      <img src="./spine-series-two/media/course-cover.webp" alt="" width="960" height="601" loading="lazy" />
+    </div>
+    <div class="somatic-course-card-body">
+      <h3>脊椎空間之舞</h3>
+      <p>以身體為筆，在空間中畫出流動的軌跡。</p>
+    </div>
+  </a>
 </div>`;
 somaDevelopmentSections[5]=somaDevelopmentCourseList;
 const danceTheatreSections={
